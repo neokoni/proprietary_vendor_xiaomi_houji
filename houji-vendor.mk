@@ -1127,6 +1127,7 @@ PRODUCT_PACKAGES += \
     libSNPESample \
     libcameraopt \
     libhalide_hexagon_host \
+    libmemunreachable-xiaomi \
     libmialgo \
     libmidebuggerdimpl_vendor \
     libmifaceempty \
@@ -1136,6 +1137,9 @@ PRODUCT_PACKAGES += \
     liboemaids_vendor \
     libopencl_loader \
     libpolygon \
+    libqcodec2_mocklutfilter \
+    libqcodec2_psfilter \
+    libqcodec2_srfilter \
     libqshcamera \
     libqvr_cam_cdsp_driver_stub \
     libqvr_cdsp_driver_stub \
