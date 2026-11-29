@@ -15909,6 +15909,7 @@ cc_prebuilt_binary {
                 "proprietary/odm/bin/hw/vendor.qti.camera.provider-service_64",
             ],
             shared_libs: [
+                "libhouji_camera_shim",
                 "camx.provider-impl",
                 "libbase",
                 "libbinder",
