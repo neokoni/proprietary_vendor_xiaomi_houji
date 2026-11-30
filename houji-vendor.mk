@@ -1145,7 +1145,6 @@ PRODUCT_PACKAGES += \
     libqvr_cdsp_driver_stub \
     libqvr_eyetracking_plugin \
     libqvrcamera_client.qti \
-    libreffeature \
     libsamplefilterplugin \
     libstreamprocessor \
     libtensorflowlite_vendor \
